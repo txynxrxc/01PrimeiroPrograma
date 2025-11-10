@@ -1,0 +1,14 @@
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\bin\Debug\net8.0\01 - PrimeiroPrograma.exe
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\bin\Debug\net8.0\01 - PrimeiroPrograma.deps.json
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\bin\Debug\net8.0\01 - PrimeiroPrograma.runtimeconfig.json
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\bin\Debug\net8.0\01 - PrimeiroPrograma.dll
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\bin\Debug\net8.0\01 - PrimeiroPrograma.pdb
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\obj\Debug\net8.0\01 - PrimeiroPrograma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\obj\Debug\net8.0\01 - PrimeiroPrograma.AssemblyInfoInputs.cache
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\obj\Debug\net8.0\01 - PrimeiroPrograma.AssemblyInfo.cs
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\obj\Debug\net8.0\01 - PrimeiroPrograma.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\obj\Debug\net8.0\01 - PrimeiroPrograma.dll
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\obj\Debug\net8.0\refint\01 - PrimeiroPrograma.dll
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\obj\Debug\net8.0\01 - PrimeiroPrograma.pdb
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\obj\Debug\net8.0\01 - PrimeiroPrograma.genruntimeconfig.cache
+C:\Users\Aluno\source\repos\Taynara Ruas\01 - PrimeiroPrograma\obj\Debug\net8.0\ref\01 - PrimeiroPrograma.dll
